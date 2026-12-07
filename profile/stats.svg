@@ -8,7 +8,7 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">omarsawaf1&#39;s GitHub Stats, Rank: B-</title>
+        <title id="titleId">omarsawaf1&#39;s GitHub Stats, Rank: C+</title>
         <desc id="descId">Total Stars Earned: 15, Total Commits  : 196, Total PRs: 24, Total Issues: 9, Contributed to (last year): 0</desc>
         <style>
           .header {
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 185.16947140179042;
+        stroke-dashoffset: 189.5071056836857;
       }
     }
   
@@ -150,7 +150,7 @@
         <g class="rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          B-
+          C+
         </text>
       
         </g>
